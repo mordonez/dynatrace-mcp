@@ -1,10 +1,10 @@
 # dynatrace-mcp
 
-A small homemade MCP server for basic Dynatrace API v2 observability.
+A small homemade [MCP](https://modelcontextprotocol.io/docs/getting-started/intro) server for basic Dynatrace API v2 observability.
 
-This project exists because in some Dynatrace tenants the official Dynatrace MCP server cannot be used due to tenant restrictions. This server is a simple fallback that only needs a Dynatrace environment URL and an API token.
+This project exists because in some Dynatrace tenants the [official Dynatrace MCP server](https://github.com/dynatrace-oss/dynatrace-mcp) cannot be used due to tenant restrictions. This server is a simple fallback that only needs a Dynatrace environment URL and an API token.
 
-It is intentionally basic. It is useful to get a quick view of what is happening in a Dynatrace environment, but the official Dynatrace MCP server is the better option when your tenant allows it.
+It is intentionally basic. It is useful to get a quick view of what is happening in a Dynatrace environment, but the [official Dynatrace MCP server](https://github.com/dynatrace-oss/dynatrace-mcp) is the better option when your tenant allows it.
 
 ## What It Does
 
@@ -45,6 +45,8 @@ The token needs the scopes for the data you want to read. Common scopes:
 - `metrics.read`
 - `events.read`
 - `slo.read`
+
+See [Access tokens — Dynatrace Docs](https://docs.dynatrace.com/docs/manage/identity-access-management/access-tokens-and-oauth-clients/access-tokens) for how to create a token with the right scopes.
 
 This MCP does not use Platform/Grail tokens.
 
@@ -149,6 +151,15 @@ This is not a full Dynatrace integration.
 - It is intended for quick operational visibility, not deep observability workflows.
 
 If your tenant supports the official Dynatrace MCP server, use that instead.
+
+## Related
+
+- [Model Context Protocol — Introduction](https://modelcontextprotocol.io/docs/getting-started/intro) — what MCP is and how it works
+- [MCP Quickstart for Claude Desktop](https://modelcontextprotocol.io/quickstart/user) — how to configure MCP servers in Claude Desktop
+- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — the SDK this server is built on
+- [Official Dynatrace MCP server](https://github.com/dynatrace-oss/dynatrace-mcp) — use this when your tenant allows it
+- [Dynatrace API v2 Reference](https://docs.dynatrace.com/docs/dynatrace-api) — full API documentation
+- [Dynatrace Access Tokens](https://docs.dynatrace.com/docs/manage/identity-access-management/access-tokens-and-oauth-clients/access-tokens) — how to create and scope API tokens
 
 ## Development
 
